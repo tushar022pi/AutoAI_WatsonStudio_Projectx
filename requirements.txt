@@ -1,0 +1,6 @@
+ibm-watson-machine-learning
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
